@@ -3,6 +3,9 @@
 Financial infrastructure for Thai independent coffee SMEs — pre-order pickup
 plus automatic unit costing, as a responsive web app.
 
+**New to the project? Start with [`OVERVIEW.md`](./OVERVIEW.md)** for what it
+does, how it's built, and how to run it.
+
 Full scope, work breakdown, and acceptance criteria live in
 [`BrewLedger_WBS_Dictionary.md`](./BrewLedger_WBS_Dictionary.md). Day-to-day
 orientation — tech stack, monorepo layout, commands, red lines — lives in
